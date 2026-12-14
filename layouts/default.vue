@@ -31,6 +31,7 @@ const items: { to: string; label: string; icon: IconName; match: (p: string) => 
       </NuxtLink>
     </nav>
     <main class="shell__main">
+      <ClientOnly><InstallBanner /></ClientOnly>
       <slot />
     </main>
     <FloatingCross />
